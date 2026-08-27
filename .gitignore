@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Models, caches, and generated analysis stay outside this repository.
+models/
+output/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt

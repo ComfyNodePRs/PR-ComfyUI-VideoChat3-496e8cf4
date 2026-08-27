@@ -1,0 +1,4 @@
+accelerate>=1.0
+transformers>=4.57,<5
+qwen-vl-utils==0.0.14
+decord==0.6.0

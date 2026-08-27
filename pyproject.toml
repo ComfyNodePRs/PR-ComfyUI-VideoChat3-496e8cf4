@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-video-chat-3"
+version = "0.2.0"
+description = "VideoChat3-4B visual video understanding nodes for ComfyUI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "accelerate>=1.0",
+  "decord==0.6.0",
+  "qwen-vl-utils==0.0.14",
+  "transformers>=4.57,<5",
+]
+
+[project.urls]
+Repository = "https://github.com/endman100/ComfyUI-VideoChat3"
+Upstream = "https://github.com/MCG-NJU/VideoChat3"
